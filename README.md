@@ -193,17 +193,18 @@ Another challenge was measuring road exposure accurately. Selecting roads that i
 
 This improved my understanding of spatial relationships, geoprocessing choices and the importance of selecting the correct analytical method for a GIS problem.
 
-## 9. Skills Demonstrated
+## Skills Demonstrated
 
 - **QGIS project management:** Organised a multi-layer GIS project containing source data, intermediate processing outputs and final map exports.
-- **Raster processing:** Worked with a 30-metre satellite-derived flood raster.
-- **Vector processing:** Prepared and analysed municipal boundaries, building footprints and road networks.
-- **Geoprocessing:** Applied Clip, Dissolve and Extract by Location operations.
-- **Spatial analysis:** Assessed the spatial relationship between flood extent and urban infrastructure.
-- **Coordinate reference systems:** Worked with geographic and projected coordinate systems for spatial processing and measurement.
+- **Raster data processing:** Worked with a 30-metre NASA OPERA DSWx-HLS satellite-derived flood raster.
+- **Vector data processing:** Prepared and analysed municipal boundaries, building footprints and road network datasets.
+- **Geoprocessing:** Applied Clip, Dissolve and Extract by Location operations to prepare and analyse spatial datasets.
+- **Spatial analysis:** Assessed the spatial relationship between mapped flood extent and urban infrastructure.
+- **Coordinate reference systems:** Worked with geographic and projected coordinate reference systems for spatial processing and measurement.
 - **OpenStreetMap data handling:** Prepared building and road datasets for infrastructure exposure analysis.
+- **Infrastructure exposure assessment:** Identified building features and road sections intersecting the mapped flood extent.
 - **Area and length calculations:** Calculated unique flooded area, building exposure rates and road length within mapped floodwater.
-- **Cartographic design:** Created print layouts and exported maps communicating spatial findings.
+- **Cartographic design:** Created professional print layouts and exported maps to communicate spatial findings.
 
 ## 10. Limitations
 
