@@ -3,3 +3,11 @@
 02_Data/02_OpenStreetMap_Data/planet_-51.291,-30.089_-51.074,-29.965-geopackage/planet_-51.291,-30.089_-51.074,-29.965.gpkg
 02_Data/03_Building_Data/Porto_Alegre_Buildings_Fixed.gpkg
 02_Data/05_Flood_Analysis_Outputs/Flood_Water_Areas_Final.gpkg
+
+# Temporary QGIS and GeoPackage files
+*.gpkg-wal
+*.gpkg-shm
+*.tif.aux.xml
+
+# Test raster - working copy
+02_Data/01_NASA_Flood_Data/During_Flood_Mosaic_CRS_Test.tif
