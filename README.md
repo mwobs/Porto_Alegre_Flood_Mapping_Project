@@ -35,10 +35,10 @@ The city experienced significant flooding during the May 2024 disaster, making i
 
 | Dataset | Source | Purpose |
 |---|---|---|
-| Flood extent raster | NASA-derived flood dataset | Mapping floodwater |
+| Flood extent raster | Satellite-derived flood dataset (product metadata to be confirmed) | Mapping floodwater |
 | Buildings | OpenStreetMap | Building exposure assessment |
 | Roads | OpenStreetMap | Road exposure assessment |
-| Municipal boundary | IBGE | Defining the study area |
+| Municipal boundary | Brazilian Institute of Geography and Statistics (IBGE) | Defining the study area |
 | Supporting spatial data | Project datasets | Spatial processing and analysis |
 
 ## 5. Methodology
@@ -50,7 +50,7 @@ The analysis was completed in QGIS through the following stages:
 3. **Municipal boundary selection:** Identified and extracted the Porto Alegre municipal boundary.
 4. **Flood extent analysis:** Clipped flood polygons to the municipal boundary and dissolved overlapping polygons to calculate the unique mapped flooded area.
 5. **Building exposure assessment:** Clipped building data to the municipality and identified building features intersecting the dissolved flood extent.
-6. **Road exposure assessment:** Prepared the municipal road network and identified road portions affected by the mapped flood extent.
+6. **Road exposure assessment:** Prepared the municipal road network, identified road features intersecting the flood extent, and clipped the road network against the dissolved flood extent to calculate the actual road length within mapped floodwater.
 7. **Cartographic presentation:** Designed the final flood exposure and infrastructure analysis maps.
 
 ## 6. Key Findings
@@ -70,6 +70,8 @@ The municipal flood analysis produced the following results:
 | Road exposure rate | Approximately 2.16% |
 
 **Interpretation:** The results indicate that approximately 14.12% of Porto Alegre's mapped municipal area falls within the mapped flood extent. The building and road results represent spatial exposure based on the available datasets, not verified physical damage.
+
+Building exposure represents mapped building features intersecting the flood extent. Road exposure is based on the actual road portions clipped to the mapped flood extent.
 
 ## 7. Maps and Visual Outputs
 
@@ -139,7 +141,7 @@ The mapped exposure should not be interpreted as verified building damage, actua
 
 Building exposure represents mapped building features intersecting the flood extent. Road exposure represents mapped road portions within the flood extent.
 
-Some large GeoPackage datasets are retained locally but excluded from this GitHub repository because they exceed GitHub's individual file size limit. These datasets are required for full reproduction of the QGIS project.
+Some large source and intermediate GeoPackage datasets are retained in the local project but excluded from this GitHub repository to keep the repository manageable. The repository includes selected final analysis outputs and supporting municipal boundary data. Reproducing the complete analysis may require obtaining the original source datasets and regenerating intermediate outputs.
 
 ## 11. Conclusion
 
